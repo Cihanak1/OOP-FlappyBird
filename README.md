@@ -22,3 +22,9 @@ Projeyi Visual Studio ile açıp F5'e basarak çalıştırabilirsiniz.
 ![Oyun](screenshots/oyun.png)
 
 ![Oyun Bitti](screenshots/oyun-bitti.png)
+
+## Öğrenci Bilgileri
+
+- **Ad Soyad:** Cihan Akalın
+- **Öğrenci Numarası:** 250541107
+- **Ders:** YMH219 Nesne Tabanlı Programlama
